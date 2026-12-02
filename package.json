@@ -1,0 +1,16 @@
+{
+  "name": "nexus-campus-portals",
+  "version": "1.0.0",
+  "description": "Student, faculty and admin college portal with three visual themes",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "sqlite3": "^5.1.7"
+  }
+}
